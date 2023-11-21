@@ -10,8 +10,8 @@
 
 5. 🖲 [Testen](..)
 
-6. 🦵🏼 [Standups]
+6. 🦵🏼 [Standups](..)
 
-7. [Kampvuursessie](..)
+7. 🔥 [Kampvuursessie](..)
 
-8. [Feedback](..)
+8. ✅ [Feedback](..)
